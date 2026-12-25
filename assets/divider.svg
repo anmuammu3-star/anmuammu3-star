@@ -1,8 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="36" viewBox="0 0 1200 36">
-<defs><linearGradient id="p" x1="0" x2="1"><stop offset="0" stop-color="#DB2777" stop-opacity="0"/><stop offset=".5" stop-color="#FF1493"/><stop offset="1" stop-color="#DB2777" stop-opacity="0"/></linearGradient>
-<style>.dot{animation:travel 4.5s ease-in-out infinite alternate}@keyframes travel{from{transform:translateX(0)}to{transform:translateX(1060px)}}
-.wave{stroke-dasharray:6 10;animation:march 1.6s linear infinite}@keyframes march{to{stroke-dashoffset:-32}}</style></defs>
-<line x1="40" y1="18" x2="1160" y2="18" stroke="url(#p)" stroke-width="2"/>
-<path class="wave" d="M40 18 Q 160 2 300 18 T 560 18 T 820 18 T 1160 18" fill="none" stroke="#FF69B4" stroke-opacity=".55" stroke-width="2"/>
-<g class="dot"><circle cx="70" cy="18" r="6" fill="#FF1493"/><circle cx="70" cy="18" r="12" fill="#FF1493" opacity=".25"/></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="70" viewBox="0 0 1200 70"><defs><linearGradient id="p" x1="0" x2="1"><stop offset="0" stop-color="#FF1493"/><stop offset=".5" stop-color="#FF69B4"/><stop offset="1" stop-color="#DB2777"/></linearGradient><style>
+.wave{fill:none;stroke:url(#p);stroke-width:4;stroke-linecap:round;stroke-dasharray:14 10;animation:march 1.2s linear infinite}@keyframes march{to{stroke-dashoffset:-24}}
+.dot{animation:travel 4s linear infinite}@keyframes travel{from{transform:translateX(0)}to{transform:translateX(1140px)}}
+.pulse{animation:pulse 1.6s ease-in-out infinite alternate;transform-origin:center}@keyframes pulse{from{opacity:.4}to{opacity:1}}
+</style></defs>
+<path class="wave" d="M10 35 Q 160 5 310 35 T 610 35 T 910 35 T 1190 35"/>
+<path class="wave" opacity=".45" d="M10 48 Q 160 22 310 48 T 610 48 T 910 48 T 1190 48"/>
+<circle class="dot" cx="30" cy="35" r="9" fill="#FF1493"/><circle class="dot" cx="30" cy="35" r="6" fill="#ffd6ec" style="animation-delay:-1.3s"/><circle class="dot" cx="30" cy="48" r="7" fill="#FF69B4" style="animation-delay:-2.6s"/>
+<text class="pulse" x="600" y="28" text-anchor="middle" font-size="22" fill="#FF1493">✦ ✦ ✦</text></svg>

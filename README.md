@@ -6,6 +6,8 @@
 [![Sakrix](https://img.shields.io/badge/Sakrix-FF1493?style=flat-square)](https://www.sakrix.in)
 [![Instagram](https://img.shields.io/badge/Instagram-%40sakrix__tech-FF69B4?style=flat-square)](https://www.instagram.com/sakrix_tech/)
 
+<img src="assets/marquee.svg" width="100%" alt="Websites · Apps · Internships · Motion UI · Sakrix" />
+
 <img src="assets/divider.svg" width="100%" alt="" />
 
 </div>

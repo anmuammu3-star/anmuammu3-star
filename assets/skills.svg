@@ -1,40 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="330" viewBox="0 0 1080 330" role="img" aria-label="Skills">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c0a20"/><stop offset="1" stop-color="#12061c"/></linearGradient>
-<linearGradient id="pink" x1="0" x2="1"><stop offset="0" stop-color="#DB2777"/><stop offset=".6" stop-color="#FF1493"/><stop offset="1" stop-color="#FF69B4"/></linearGradient>
-<style>text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
-.title{font-size:26px;font-weight:800;fill:#fff;letter-spacing:2px}
-.label{font-size:20px;font-weight:600;fill:#ffd6ec}
-.pct{font-size:18px;font-weight:700;fill:#FF69B4}
-.bar{transform-origin:300px 0;transform:scaleX(0);animation:fill 1.3s cubic-bezier(.2,.8,.25,1) forwards}
-@keyframes fill{to{transform:scaleX(1)}}
-.shine{animation:shine 2.8s ease-in-out infinite}
-@keyframes shine{0%{transform:translateX(0);opacity:0}25%{opacity:.35}60%,100%{transform:translateX(560px);opacity:0}}</style></defs>
-<rect width="1080" height="330" rx="24" fill="url(#bg)"/>
-<rect width="1080" height="330" rx="24" fill="none" stroke="#FF69B4" stroke-opacity=".25"/>
-<text class="title" x="60" y="42">STACK</text>
-<text x="60" y="64" class="label">React</text>
-<rect x="300" y="44" width="640" height="18" rx="9" fill="#ffffff" opacity=".08"/>
-<rect class="bar" x="300" y="44" width="608" height="18" rx="9" fill="url(#pink)" style="animation-delay:0.20s"/>
-<rect class="shine" x="300" y="44" width="90" height="18" rx="9" fill="#fff" opacity="0" style="animation-delay:1.00s"/>
-<text x="970" y="64" class="pct">95%</text>
-<text x="60" y="116" class="label">Next.js</text>
-<rect x="300" y="96" width="640" height="18" rx="9" fill="#ffffff" opacity=".08"/>
-<rect class="bar" x="300" y="96" width="576" height="18" rx="9" fill="url(#pink)" style="animation-delay:0.42s"/>
-<rect class="shine" x="300" y="96" width="90" height="18" rx="9" fill="#fff" opacity="0" style="animation-delay:1.22s"/>
-<text x="970" y="116" class="pct">90%</text>
-<text x="60" y="168" class="label">TypeScript</text>
-<rect x="300" y="148" width="640" height="18" rx="9" fill="#ffffff" opacity=".08"/>
-<rect class="bar" x="300" y="148" width="563" height="18" rx="9" fill="url(#pink)" style="animation-delay:0.64s"/>
-<rect class="shine" x="300" y="148" width="90" height="18" rx="9" fill="#fff" opacity="0" style="animation-delay:1.44s"/>
-<text x="970" y="168" class="pct">88%</text>
-<text x="60" y="220" class="label">Tailwind CSS</text>
-<rect x="300" y="200" width="640" height="18" rx="9" fill="#ffffff" opacity=".08"/>
-<rect class="bar" x="300" y="200" width="602" height="18" rx="9" fill="url(#pink)" style="animation-delay:0.86s"/>
-<rect class="shine" x="300" y="200" width="90" height="18" rx="9" fill="#fff" opacity="0" style="animation-delay:1.66s"/>
-<text x="970" y="220" class="pct">94%</text>
-<text x="60" y="272" class="label">Framer Motion</text>
-<rect x="300" y="252" width="640" height="18" rx="9" fill="#ffffff" opacity=".08"/>
-<rect class="bar" x="300" y="252" width="589" height="18" rx="9" fill="url(#pink)" style="animation-delay:1.08s"/>
-<rect class="shine" x="300" y="252" width="90" height="18" rx="9" fill="#fff" opacity="0" style="animation-delay:1.88s"/>
-<text x="970" y="272" class="pct">92%</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="480" viewBox="0 0 1100 480" font-family="Segoe UI, Helvetica, Arial, sans-serif"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a0b1e"/><stop offset="1" stop-color="#2b0f2e"/></linearGradient>
+<linearGradient id="p" x1="0" x2="1"><stop offset="0" stop-color="#DB2777"/><stop offset=".6" stop-color="#FF1493"/><stop offset="1" stop-color="#FF69B4"/></linearGradient>
+<style>
+.bar{transform-origin:330px center;animation:fill 2.4s cubic-bezier(.2,.8,.2,1) both, breathe 3s ease-in-out 2.6s infinite alternate}
+@keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}} @keyframes breathe{from{opacity:.82}to{opacity:1}}
+.shine{animation:shine 2.8s linear infinite} @keyframes shine{from{transform:translateX(0);opacity:0}25%{opacity:.3}to{transform:translateX(560px);opacity:0}}
+.slide{opacity:0;animation:slide .8s ease forwards} @keyframes slide{from{transform:translateX(-28px);opacity:0}to{transform:translateX(0);opacity:1}}
+.rise{opacity:0;animation:rise 6s linear infinite} @keyframes rise{0%{transform:translateY(24px);opacity:0}25%{opacity:.9}100%{transform:translateY(-70px);opacity:0}}
+</style></defs><rect width="1100" height="480" rx="28" fill="url(#bg)"/><circle class="rise" cx="949" cy="235" r="2" fill="#ffd6ec" style="animation-delay:2.31s;animation-duration:6.59s"/><circle class="rise" cx="1059" cy="42" r="2" fill="#FF1493" style="animation-delay:5.91s;animation-duration:7.94s"/><circle class="rise" cx="182" cy="145" r="3" fill="#ffd6ec" style="animation-delay:0.24s;animation-duration:7.89s"/><circle class="rise" cx="275" cy="429" r="4" fill="#ffd6ec" style="animation-delay:5.1s;animation-duration:7.38s"/><circle class="rise" cx="841" cy="86" r="4" fill="#FF1493" style="animation-delay:4.2s;animation-duration:4.45s"/><circle class="rise" cx="385" cy="227" r="2" fill="#FF1493" style="animation-delay:1.61s;animation-duration:4.08s"/><circle class="rise" cx="543" cy="52" r="2.5" fill="#DB2777" style="animation-delay:0.4s;animation-duration:8.31s"/><circle class="rise" cx="33" cy="183" r="4" fill="#FF69B4" style="animation-delay:5.56s;animation-duration:5.34s"/><circle class="rise" cx="98" cy="279" r="2.5" fill="#ffd6ec" style="animation-delay:5.63s;animation-duration:8.85s"/><circle class="rise" cx="113" cy="102" r="2.5" fill="#FF69B4" style="animation-delay:5.59s;animation-duration:7.14s"/><circle class="rise" cx="603" cy="238" r="2.5" fill="#ffd6ec" style="animation-delay:1.62s;animation-duration:8.02s"/><circle class="rise" cx="85" cy="17" r="2" fill="#FF69B4" style="animation-delay:4.4s;animation-duration:6.76s"/><circle class="rise" cx="1063" cy="253" r="2.5" fill="#DB2777" style="animation-delay:5.61s;animation-duration:4.53s"/><circle class="rise" cx="1023" cy="289" r="4" fill="#FF69B4" style="animation-delay:5.82s;animation-duration:5.54s"/><circle class="rise" cx="480" cy="185" r="2.5" fill="#FF69B4" style="animation-delay:4.99s;animation-duration:7.53s"/><circle class="rise" cx="838" cy="187" r="2" fill="#ffd6ec" style="animation-delay:5.02s;animation-duration:4.07s"/><circle class="rise" cx="892" cy="93" r="2" fill="#ffd6ec" style="animation-delay:0.51s;animation-duration:8.21s"/><circle class="rise" cx="506" cy="364" r="3" fill="#ffd6ec" style="animation-delay:0.27s;animation-duration:4.93s"/><circle class="rise" cx="923" cy="11" r="3" fill="#ffd6ec" style="animation-delay:2.18s;animation-duration:5.64s"/><circle class="rise" cx="510" cy="27" r="3" fill="#ffd6ec" style="animation-delay:1.31s;animation-duration:4.91s"/><circle class="rise" cx="791" cy="52" r="4" fill="#FF69B4" style="animation-delay:1.67s;animation-duration:7.28s"/><circle class="rise" cx="1043" cy="407" r="2" fill="#FF69B4" style="animation-delay:0.55s;animation-duration:8.09s"/><circle class="rise" cx="828" cy="310" r="2" fill="#FF69B4" style="animation-delay:2.36s;animation-duration:5.5s"/><circle class="rise" cx="183" cy="309" r="2.5" fill="#DB2777" style="animation-delay:3.95s;animation-duration:7.58s"/>
+<text x="70" y="48" font-size="30" font-weight="800" fill="url(#p)">⚡ Skills in motion</text><g><text class="slide" x="70" y="86" font-size="24" font-weight="700" fill="#fff" style="animation-delay:0.0s">React</text>
+<rect x="330" y="62" width="640" height="26" rx="13" fill="#3a153d"/>
+<rect class="bar" x="330" y="62" width="608" height="26" rx="13" fill="url(#p)" style="animation-delay:0.0s"/>
+<rect class="shine" x="330" y="62" width="110" height="26" rx="13" fill="#fff" opacity=".28" style="animation-delay:0.0s"/>
+<text class="slide" x="1010" y="86" font-size="23" font-weight="800" fill="#FF69B4" style="animation-delay:0.5s">95%</text></g><g><text class="slide" x="70" y="148" font-size="24" font-weight="700" fill="#fff" style="animation-delay:0.15s">Next.js</text>
+<rect x="330" y="124" width="640" height="26" rx="13" fill="#3a153d"/>
+<rect class="bar" x="330" y="124" width="576" height="26" rx="13" fill="url(#p)" style="animation-delay:0.18s"/>
+<rect class="shine" x="330" y="124" width="110" height="26" rx="13" fill="#fff" opacity=".28" style="animation-delay:0.4s"/>
+<text class="slide" x="1010" y="148" font-size="23" font-weight="800" fill="#FF69B4" style="animation-delay:0.6799999999999999s">90%</text></g><g><text class="slide" x="70" y="210" font-size="24" font-weight="700" fill="#fff" style="animation-delay:0.3s">TypeScript</text>
+<rect x="330" y="186" width="640" height="26" rx="13" fill="#3a153d"/>
+<rect class="bar" x="330" y="186" width="563" height="26" rx="13" fill="url(#p)" style="animation-delay:0.36s"/>
+<rect class="shine" x="330" y="186" width="110" height="26" rx="13" fill="#fff" opacity=".28" style="animation-delay:0.8s"/>
+<text class="slide" x="1010" y="210" font-size="23" font-weight="800" fill="#FF69B4" style="animation-delay:0.86s">88%</text></g><g><text class="slide" x="70" y="272" font-size="24" font-weight="700" fill="#fff" style="animation-delay:0.44999999999999996s">Tailwind CSS</text>
+<rect x="330" y="248" width="640" height="26" rx="13" fill="#3a153d"/>
+<rect class="bar" x="330" y="248" width="601" height="26" rx="13" fill="url(#p)" style="animation-delay:0.54s"/>
+<rect class="shine" x="330" y="248" width="110" height="26" rx="13" fill="#fff" opacity=".28" style="animation-delay:1.2000000000000002s"/>
+<text class="slide" x="1010" y="272" font-size="23" font-weight="800" fill="#FF69B4" style="animation-delay:1.04s">94%</text></g><g><text class="slide" x="70" y="334" font-size="24" font-weight="700" fill="#fff" style="animation-delay:0.6s">Framer Motion</text>
+<rect x="330" y="310" width="640" height="26" rx="13" fill="#3a153d"/>
+<rect class="bar" x="330" y="310" width="588" height="26" rx="13" fill="url(#p)" style="animation-delay:0.72s"/>
+<rect class="shine" x="330" y="310" width="110" height="26" rx="13" fill="#fff" opacity=".28" style="animation-delay:1.6s"/>
+<text class="slide" x="1010" y="334" font-size="23" font-weight="800" fill="#FF69B4" style="animation-delay:1.22s">92%</text></g><g><text class="slide" x="70" y="396" font-size="24" font-weight="700" fill="#fff" style="animation-delay:0.75s">UI / Motion Design</text>
+<rect x="330" y="372" width="640" height="26" rx="13" fill="#3a153d"/>
+<rect class="bar" x="330" y="372" width="614" height="26" rx="13" fill="url(#p)" style="animation-delay:0.8999999999999999s"/>
+<rect class="shine" x="330" y="372" width="110" height="26" rx="13" fill="#fff" opacity=".28" style="animation-delay:2.0s"/>
+<text class="slide" x="1010" y="396" font-size="23" font-weight="800" fill="#FF69B4" style="animation-delay:1.4s">96%</text></g></svg>
