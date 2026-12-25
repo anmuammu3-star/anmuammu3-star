@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="36" viewBox="0 0 1200 36">
+<defs><linearGradient id="p" x1="0" x2="1"><stop offset="0" stop-color="#DB2777" stop-opacity="0"/><stop offset=".5" stop-color="#FF1493"/><stop offset="1" stop-color="#DB2777" stop-opacity="0"/></linearGradient>
+<style>.dot{animation:travel 4.5s ease-in-out infinite alternate}@keyframes travel{from{transform:translateX(0)}to{transform:translateX(1060px)}}
+.wave{stroke-dasharray:6 10;animation:march 1.6s linear infinite}@keyframes march{to{stroke-dashoffset:-32}}</style></defs>
+<line x1="40" y1="18" x2="1160" y2="18" stroke="url(#p)" stroke-width="2"/>
+<path class="wave" d="M40 18 Q 160 2 300 18 T 560 18 T 820 18 T 1160 18" fill="none" stroke="#FF69B4" stroke-opacity=".55" stroke-width="2"/>
+<g class="dot"><circle cx="70" cy="18" r="6" fill="#FF1493"/><circle cx="70" cy="18" r="12" fill="#FF1493" opacity=".25"/></g>
+</svg>

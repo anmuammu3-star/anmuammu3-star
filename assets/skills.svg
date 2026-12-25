@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="330" viewBox="0 0 1080 330" role="img" aria-label="Skills">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c0a20"/><stop offset="1" stop-color="#12061c"/></linearGradient>
+<linearGradient id="pink" x1="0" x2="1"><stop offset="0" stop-color="#DB2777"/><stop offset=".6" stop-color="#FF1493"/><stop offset="1" stop-color="#FF69B4"/></linearGradient>
+<style>text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.title{font-size:26px;font-weight:800;fill:#fff;letter-spacing:2px}
+.label{font-size:20px;font-weight:600;fill:#ffd6ec}
+.pct{font-size:18px;font-weight:700;fill:#FF69B4}
+.bar{transform-origin:300px 0;transform:scaleX(0);animation:fill 1.3s cubic-bezier(.2,.8,.25,1) forwards}
+@keyframes fill{to{transform:scaleX(1)}}
+.shine{animation:shine 2.8s ease-in-out infinite}
+@keyframes shine{0%{transform:translateX(0);opacity:0}25%{opacity:.35}60%,100%{transform:translateX(560px);opacity:0}}</style></defs>
+<rect width="1080" height="330" rx="24" fill="url(#bg)"/>
+<rect width="1080" height="330" rx="24" fill="none" stroke="#FF69B4" stroke-opacity=".25"/>
+<text class="title" x="60" y="42">STACK</text>
+<text x="60" y="64" class="label">React</text>
+<rect x="300" y="44" width="640" height="18" rx="9" fill="#ffffff" opacity=".08"/>
+<rect class="bar" x="300" y="44" width="608" height="18" rx="9" fill="url(#pink)" style="animation-delay:0.20s"/>
+<rect class="shine" x="300" y="44" width="90" height="18" rx="9" fill="#fff" opacity="0" style="animation-delay:1.00s"/>
+<text x="970" y="64" class="pct">95%</text>
+<text x="60" y="116" class="label">Next.js</text>
+<rect x="300" y="96" width="640" height="18" rx="9" fill="#ffffff" opacity=".08"/>
+<rect class="bar" x="300" y="96" width="576" height="18" rx="9" fill="url(#pink)" style="animation-delay:0.42s"/>
+<rect class="shine" x="300" y="96" width="90" height="18" rx="9" fill="#fff" opacity="0" style="animation-delay:1.22s"/>
+<text x="970" y="116" class="pct">90%</text>
+<text x="60" y="168" class="label">TypeScript</text>
+<rect x="300" y="148" width="640" height="18" rx="9" fill="#ffffff" opacity=".08"/>
+<rect class="bar" x="300" y="148" width="563" height="18" rx="9" fill="url(#pink)" style="animation-delay:0.64s"/>
+<rect class="shine" x="300" y="148" width="90" height="18" rx="9" fill="#fff" opacity="0" style="animation-delay:1.44s"/>
+<text x="970" y="168" class="pct">88%</text>
+<text x="60" y="220" class="label">Tailwind CSS</text>
+<rect x="300" y="200" width="640" height="18" rx="9" fill="#ffffff" opacity=".08"/>
+<rect class="bar" x="300" y="200" width="602" height="18" rx="9" fill="url(#pink)" style="animation-delay:0.86s"/>
+<rect class="shine" x="300" y="200" width="90" height="18" rx="9" fill="#fff" opacity="0" style="animation-delay:1.66s"/>
+<text x="970" y="220" class="pct">94%</text>
+<text x="60" y="272" class="label">Framer Motion</text>
+<rect x="300" y="252" width="640" height="18" rx="9" fill="#ffffff" opacity=".08"/>
+<rect class="bar" x="300" y="252" width="589" height="18" rx="9" fill="url(#pink)" style="animation-delay:1.08s"/>
+<rect class="shine" x="300" y="252" width="90" height="18" rx="9" fill="#fff" opacity="0" style="animation-delay:1.88s"/>
+<text x="970" y="272" class="pct">92%</text>
+</svg>
